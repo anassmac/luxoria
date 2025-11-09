@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxoria - Luxury Beyond Time</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Libreria per animazioni scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- Font elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">LUXORIA</div>
+    <nav>
+      <a href="#home" class="nav-link" data-en="HOME" data-fr="ACCUEIL">HOME</a>
+      <a href="#shop" class="nav-link" data-en="SHOP" data-fr="BOUTIQUE">SHOP</a>
+      <a href="#about" class="nav-link" data-en="ABOUT" data-fr="À PROPOS">ABOUT</a>
+      <a href="#contact" class="nav-link" data-en="CONTACT" data-fr="CONTACT">CONTACT</a>
+    </nav>
+    <div class="lang-toggle">
+      <span id="lang-en" class="active">ENG</span> / <span id="lang-fr">FR</span>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <div class="hero" id="home">
+    <video autoplay muted loop playsinline id="bg-video">
+      <source src="background-luxoria.mp4" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+    <div class="hero-overlay">
+      <h1 id="logo-luxoria">LUXORIA</h1>
+    </div>
+  </div>
+
+  <!-- SHOP SECTION -->
+  <section id="shop" class="shop-section">
+    <h2 data-en="Our Collection" data-fr="Notre Collection">Our Collection</h2>
+    <div class="products">
+      <div class="product" data-aos="fade-up">
+        <img src="rolex1.jpg" alt="Rolex Submariner" />
+        <h3>Rolex Submariner</h3>
+        <p class="price">€13,000</p>
+        <div class="paypal-button-container" id="paypal-button-1"></div>
+      </div>
+
+      <div class="product" data-aos="fade-up" data-aos-delay="100">
+        <img src="rolex1.jpg" alt="Rolex Submariner" />
+        <h3>Rolex Submariner</h3>
+        <p class="price">€14,000</p>
+        <div class="paypal-button-container" id="paypal-button-2"></div>
+      </div>
+
+      <div class="product" data-aos="fade-up" data-aos-delay="200">
+        <img src="rolex1.jpg" alt="Rolex Submariner" />
+        <h3>Rolex Submariner</h3>
+        <p class="price">€15,000</p>
+        <div class="paypal-button-container" id="paypal-button-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2 data-en="About Luxoria" data-fr="À propos de Luxoria">About Luxoria</h2>
+    <p data-en="Luxoria celebrates timeless elegance, offering a curated selection of the world’s most prestigious watches."
+       data-fr="Luxoria célèbre l'élégance intemporelle en proposant une sélection des montres les plus prestigieuses au monde.">
+       Luxoria celebrates timeless elegance, offering a curated selection of the world’s most prestigious watches.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2 data-en="Contact Us" data-fr="Contactez-nous">Contact Us</h2>
+    <p>Email: <a href="mailto:info@luxoria.com">info@luxoria.com</a></p>
+    <p data-en="We ship across Europe with DHL Express."
+       data-fr="Nous livrons dans toute l'Europe avec DHL Express.">
+       We ship across Europe with DHL Express.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Luxoria. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Librerie JS -->
+  <script src="https://www.paypal.com/sdk/js?client-id=AX-XfJdvuDbOtlGXuhTO5m0yH9o2QVNlYoKluMp59jTA42BF7AmabY3uN58WYPUc-EBax-eJ6vBJ1ORg"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

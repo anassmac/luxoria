@@ -1,0 +1,19 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads" # Dove verranno salvate le immagini
+public_folder: "/uploads"
+
+collections:
+  - name: "products"
+    label: "Prodotti"
+    folder: "content/products"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Nome Prodotto", name: "title", widget: "string" }
+      - { label: "Prezzo (€)", name: "price", widget: "string" }
+      - { label: "Categoria", name: "category", widget: "select", options: ["Orologi", "Borse", "Portafogli", "Cinture"] }
+      - { label: "Descrizione", name: "description", widget: "text" }
+      - { label: "Immagine Principale", name: "image", widget: "image" }
